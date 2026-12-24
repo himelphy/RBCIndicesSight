@@ -18,7 +18,7 @@ There is no public leaderboard. Progression is self-paced and mastery-based.
 HOW TO RUN THE APP
 ------------------
 1. Open R or RStudio.
-2. Save the app script as `app.R` in a dedicated folder.
+2. Save the app script as `RBCIndicesSight.R` in a dedicated folder.
 3. Run the app using the "Run App" button in RStudio, or execute:
        shiny::runApp()
 4. Any missing required packages (shiny, bslib, ggplot2, DT) will be installed
