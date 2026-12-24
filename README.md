@@ -1,7 +1,7 @@
 
                           RBCIndiecsSight
          Competency-Aligned Gamification for Red Blood Cell Indices
-
+--------
 
 OVERVIEW
 --------
@@ -80,7 +80,7 @@ Open the "Mastery Log & Export" tab to:
 AUTHOR & DISCLAIMER
 -------------------
 Prepared by:
-Dr. Himel Mondal
+Dr. Himel Mondal, 
 Physiology, AIIMS Deoghar
 Email: himel.physiology@aiimsdeoghar.edu.in
 
