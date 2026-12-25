@@ -1,5 +1,5 @@
 # ==============================================================================
-# RBCIndiecsSight: Anemia Ward Challenge (RBC Indices)
+# RBCIndiecsSight
 # Standalone Single-Script R Shiny Application
 # ==============================================================================
 
