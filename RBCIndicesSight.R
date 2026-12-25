@@ -157,7 +157,7 @@ build_mastery_plot <- function(log_df) {
 
 # 3. User Interface
 ui <- page_navbar(
-  title = "RBCIndiecsSight: RBC Indices",
+  title = "RBCIndiecsSight",
   theme = bs_theme(version = 5, bootswatch = "flatly", primary = "#1E3A5F"),
   
   # Tier 1 Tab
